@@ -1,0 +1,1 @@
+{"name":"portfolio-cientifico","private":true,"type":"module","scripts":{"test":"node validate.mjs && node tests/render-smoke.mjs"}}
