@@ -89,7 +89,8 @@ export default {
       'Coorte AD de validação — ROSMAP',
       'AD validation cohort — ROSMAP',
       'Cohorte AD de validación — ROSMAP',
-      '' // inserir o endereço oficial de acesso ao ROSMAP
+      'https://adknowledgeportal.synapse.org/Explore/Studies/DetailsPage/StudyData?Study=syn3219045&utm_source=chatgpt.com'
+  
     )
   ],
 
