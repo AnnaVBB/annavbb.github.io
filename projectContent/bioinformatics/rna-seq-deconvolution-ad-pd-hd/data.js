@@ -50,16 +50,6 @@ export default {
 
   github: 'https://github.com/AnnaVBB/AnnaVBB-rnaseq_deconvolution_AD_PD_HD',
 
-  report: [
-    linkItem(
-      'Relatório científico',
-      'Scientific report',
-      'Informe científico',
-      'assets/reports/deconvolution_ad_pd_hd.pdf'
-      // se preferir, troque por um link https
-    )
-  ],
-
   dataset: [
     linkItem(
       'Dataset AD — GSE53697 (coorte inicial)',
